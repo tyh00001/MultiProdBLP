@@ -1,0 +1,163 @@
+\nonstopmode{}
+\documentclass[a4paper]{book}
+\usepackage[times,inconsolata,hyper]{Rd}
+\usepackage{makeidx}
+\usepackage[utf8]{inputenc} % @SET ENCODING@
+% \usepackage{graphicx} % @USE GRAPHICX@
+\makeindex{}
+\begin{document}
+\chapter*{}
+\begin{center}
+{\textbf{\huge Package `cppTests'}}
+\par\bigskip{\large \today}
+\end{center}
+\ifthenelse{\boolean{Rd@use@hyper}}{\hypersetup{pdftitle = {cppTests: What the package does (short line)}}}{}
+\begin{description}
+\raggedright{}
+\item[Type]\AsIs{Package}
+\item[Title]\AsIs{What the package does (short line)}
+\item[Version]\AsIs{1.0}
+\item[Date]\AsIs{2026-01-05}
+\item[Author]\AsIs{Who wrote it}
+\item[Maintainer]\AsIs{Who to complain to
+}\email{yourfault@somewhere.net}\AsIs{}
+\item[Description]\AsIs{More about what it does
+(maybe more than one line)}
+\item[License]\AsIs{What license is it under?}
+\item[Imports]\AsIs{Rcpp (>= 1.0.7)}
+\item[LinkingTo]\AsIs{Rcpp, RcppArmadillo}
+\item[NeedsCompilation]\AsIs{yes}
+\item[ExperimentalWindowsRuntime]\AsIs{ucrt}
+\item[Archs]\AsIs{x64}
+\end{description}
+\Rdcontents{\R{} topics documented:}
+\inputencoding{utf8}
+\HeaderA{cppTests-package}{What the package does (short line)}{cppTests.Rdash.package}
+\aliasA{cppTests}{cppTests-package}{cppTests}
+\keyword{package}{cppTests-package}
+%
+\begin{Description}\relax
+More about what it does
+    (maybe more than one line)
+\end{Description}
+%
+\begin{Details}\relax
+
+The DESCRIPTION file:
+
+\Tabular{ll}{
+Package: & cppTests\\{}
+Type: & Package\\{}
+Title: & What the package does (short line)\\{}
+Version: & 1.0\\{}
+Date: & 2026-01-05\\{}
+Author: & Who wrote it\\{}
+Maintainer: & Who to complain to
+<yourfault@somewhere.net>\\{}
+Description: & More about what it does
+    (maybe more than one line)\\{}
+License: & What license is it under?\\{}
+Imports: & Rcpp (>= 1.0.7)\\{}
+LinkingTo: & Rcpp, RcppArmadillo\\{}
+Archs: & x64\\{}
+}
+
+Index of help topics:
+\begin{alltt}
+cppTests-package        What the package does (short line)
+rcpparma_hello_world    Set of functions in example RcppArmadillo
+                        package
+\end{alltt}
+
+\textasciitilde{}\textasciitilde{} An overview of how to use the package, \textasciitilde{}\textasciitilde{}
+\textasciitilde{}\textasciitilde{} including the most important functions \textasciitilde{}\textasciitilde{}
+\end{Details}
+%
+\begin{Author}\relax
+Who wrote it
+
+Maintainer: Who to complain to
+<yourfault@somewhere.net>
+\end{Author}
+%
+\begin{References}\relax
+\textasciitilde{}\textasciitilde{} Literature or other references for background information \textasciitilde{}\textasciitilde{}
+\end{References}
+%
+\begin{SeeAlso}\relax
+\textasciitilde{}\textasciitilde{} Optional links to other man pages, e.g. \textasciitilde{}\textasciitilde{}
+\textasciitilde{}\textasciitilde{} \code{\LinkA{<pkg>}{<pkg>}} \textasciitilde{}\textasciitilde{}
+\end{SeeAlso}
+%
+\begin{Examples}
+\begin{ExampleCode}
+~~ simple examples of the most important functions ~~
+\end{ExampleCode}
+\end{Examples}
+\inputencoding{utf8}
+\HeaderA{RcppArmadillo-Functions}{Set of functions in example RcppArmadillo package}{RcppArmadillo.Rdash.Functions}
+\aliasA{rcpparma\_bothproducts}{RcppArmadillo-Functions}{rcpparma.Rul.bothproducts}
+\aliasA{rcpparma\_hello\_world}{RcppArmadillo-Functions}{rcpparma.Rul.hello.Rul.world}
+\aliasA{rcpparma\_innerproduct}{RcppArmadillo-Functions}{rcpparma.Rul.innerproduct}
+\aliasA{rcpparma\_outerproduct}{RcppArmadillo-Functions}{rcpparma.Rul.outerproduct}
+%
+\begin{Description}\relax
+These four functions are created when
+\code{RcppArmadillo.package.skeleton()} is invoked to create a
+skeleton packages.
+\end{Description}
+%
+\begin{Usage}
+\begin{verbatim}
+rcpparma_hello_world()
+rcpparma_outerproduct(x)
+rcpparma_innerproduct(x)
+rcpparma_bothproducts(x)
+\end{verbatim}
+\end{Usage}
+%
+\begin{Arguments}
+\begin{ldescription}
+\item[\code{x}] a numeric vector
+\end{ldescription}
+\end{Arguments}
+%
+\begin{Details}\relax
+These are example functions which should be largely
+self-explanatory. Their main benefit is to demonstrate how to write a
+function using the Armadillo C++ classes, and to have to such a
+function accessible from R.
+\end{Details}
+%
+\begin{Value}
+\code{rcpparma\_hello\_world()} does not return a value, but displays a
+message to the console.
+
+\code{rcpparma\_outerproduct()} returns a numeric matrix computed as the
+outer (vector) product of \code{x}.
+
+\code{rcpparma\_innerproduct()} returns a double computer as the inner
+(vector) product of \code{x}.
+
+\code{rcpparma\_bothproducts()} returns a list with both the outer and
+inner products.
+
+\end{Value}
+%
+\begin{Author}\relax
+Dirk Eddelbuettel
+\end{Author}
+%
+\begin{References}\relax
+See the documentation for Armadillo, and RcppArmadillo, for more details.
+\end{References}
+%
+\begin{Examples}
+\begin{ExampleCode}
+  x <- sqrt(1:4)
+  rcpparma_innerproduct(x)
+  rcpparma_outerproduct(x)
+\end{ExampleCode}
+\end{Examples}
+\printindex{}
+\end{document}

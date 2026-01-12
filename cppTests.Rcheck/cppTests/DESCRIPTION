@@ -1,0 +1,18 @@
+Package: cppTests
+Type: Package
+Title: What the package does (short line)
+Version: 1.0
+Date: 2026-01-05
+Author: Who wrote it
+Maintainer: Who to complain to
+ <yourfault@somewhere.net>
+Description: More about what it does
+    (maybe more than one line)
+License: What license is it under?
+Imports: Rcpp (>= 1.0.7)
+LinkingTo: Rcpp, RcppArmadillo
+NeedsCompilation: yes
+Packaged: 2026-01-05 22:54:17 UTC; Yao
+Built: R 4.2.0; x86_64-w64-mingw32; 2026-01-05 22:54:24 UTC; windows
+ExperimentalWindowsRuntime: ucrt
+Archs: x64

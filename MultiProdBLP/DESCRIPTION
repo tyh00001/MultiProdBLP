@@ -1,0 +1,12 @@
+Package: MultiProdBLP
+Type: Package
+Title: Bayesian Multi Product BLP with Firm Level Market Shares.
+Version: 0.1.2
+Author: Tsan-Yao Huang
+Maintainer: Tsan-Yao Huang <tyhuang0001@gmail.com>
+Description: Bayesian BLP Demand Estimations of Multiple Product Firms 
+License: What license is it under?
+IMPORTS: bayesm, Rcpp, RcppArmadillo, MASS, mvtnorm, compiler, parallel
+Depends: bayesm, Rcpp, RcppArmadillo, MASS, mvtnorm, compiler, parallel
+LinkingTo: bayesm, Rcpp, RcppArmadillo, MASS, mvtnorm, compiler, parallel
+SystemRequirements: C++11

@@ -1,0 +1,2 @@
+useDynLib(MultiProdBLP, .registration = TRUE)
+importFrom(Rcpp, evalCpp)

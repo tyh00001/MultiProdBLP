@@ -1,0 +1,21 @@
+* installing *source* package 'cppTests' ...
+** using staged installation
+** libs
+g++  -std=gnu++11 -I"C:/PROGRA~1/R/R-42~1.0/include" -DNDEBUG  -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/Rcpp/include' -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/RcppArmadillo/include'   -I"C:/rtools42/x86_64-w64-mingw32.static.posix/include"  -fopenmp    -O2 -Wall  -mfpmath=sse -msse2 -mstackrealign  -c MNP_calc.cpp -o MNP_calc.o
+g++  -std=gnu++11 -I"C:/PROGRA~1/R/R-42~1.0/include" -DNDEBUG  -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/Rcpp/include' -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/RcppArmadillo/include'   -I"C:/rtools42/x86_64-w64-mingw32.static.posix/include"  -fopenmp    -O2 -Wall  -mfpmath=sse -msse2 -mstackrealign  -c MNP_calc1.cpp -o MNP_calc1.o
+g++  -std=gnu++11 -I"C:/PROGRA~1/R/R-42~1.0/include" -DNDEBUG  -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/Rcpp/include' -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/RcppArmadillo/include'   -I"C:/rtools42/x86_64-w64-mingw32.static.posix/include"  -fopenmp    -O2 -Wall  -mfpmath=sse -msse2 -mstackrealign  -c RcppExports.cpp -o RcppExports.o
+g++  -std=gnu++11 -I"C:/PROGRA~1/R/R-42~1.0/include" -DNDEBUG  -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/Rcpp/include' -I'C:/Users/Yao/AppData/Local/R/win-library/4.2/RcppArmadillo/include'   -I"C:/rtools42/x86_64-w64-mingw32.static.posix/include"  -fopenmp    -O2 -Wall  -mfpmath=sse -msse2 -mstackrealign  -c rcpparma_hello_world.cpp -o rcpparma_hello_world.o
+g++ -shared -s -static-libgcc -o cppTests.dll tmp.def MNP_calc.o MNP_calc1.o RcppExports.o rcpparma_hello_world.o -fopenmp -LC:/PROGRA~1/R/R-42~1.0/bin/x64 -lRlapack -LC:/PROGRA~1/R/R-42~1.0/bin/x64 -lRblas -lgfortran -lm -lquadmath -LC:/rtools42/x86_64-w64-mingw32.static.posix/lib/x64 -LC:/rtools42/x86_64-w64-mingw32.static.posix/lib -LC:/PROGRA~1/R/R-42~1.0/bin/x64 -lR
+installing to D:/MultiProdBLP/cppTests.Rcheck/00LOCK-cppTests/00new/cppTests/libs/x64
+** R
+** byte-compile and prepare package for lazy loading
+** help
+Warning: cppTests-package.Rd:27: All text must be in a section
+Warning: cppTests-package.Rd:28: All text must be in a section
+Warning: cppTests-package.Rd:29: All text must be in a section
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (cppTests)

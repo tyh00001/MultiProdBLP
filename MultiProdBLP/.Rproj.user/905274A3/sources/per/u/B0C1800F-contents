@@ -1,0 +1,19 @@
+
+
+library(microbenchmark)
+# Generate data
+m=nrow(diag(2))
+L = m
+N=100
+# Run benchmark
+res <- microbenchmark(
+  res0 <- lapply(1:markets, function(k) lapply(1:dim_T, function(i)
+    MASS::mvrnorm(N, mu = rep(0,m), Sigma = diag(2)))),
+  res1 <- lapply(1:markets, function(k) {
+    vapply(1:dim_T, function(i) {
+      MASS::mvrnorm(n = N, mu = rep(0, m), Sigma = diag(2))
+    }, FUN.VALUE = matrix(0, nrow = N, ncol = m))}),
+    times = 1000
+)
+
+print(res)

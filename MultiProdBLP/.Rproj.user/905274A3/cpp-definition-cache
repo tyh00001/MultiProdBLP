@@ -1,0 +1,291 @@
+[
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc.cpp",
+        "file_last_write": 1767661314.0,
+        "definitions": [
+            {
+                "usr": "c:@F@myMNL#&1$@N@arma@S@Mat>#d#S0_#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "myMNL(const arma::mat &, const arma::mat &, const arma::mat &)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc.cpp",
+                "line": 9,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc1.cpp",
+        "file_last_write": 1767644713.0,
+        "definitions": [
+            {
+                "usr": "c:@F@myMNL1#$@N@arma@S@Mat>#d#S0_#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "myMNL1(arma::mat, arma::mat, arma::mat)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc1.cpp",
+                "line": 18,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc2.cpp",
+        "file_last_write": 1767661503.0,
+        "definitions": [
+            {
+                "usr": "c:@F@myMNL2#$@N@arma@S@Mat>#d#$@N@Rcpp@S@Vector>#VI19#@N@Rcpp@ST>1#T@PreserveStorage#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "myMNL2(arma::mat, Rcpp::List, arma::mat)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc2.cpp",
+                "line": 5,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc_bak1.cpp",
+        "file_last_write": 1767661612.0,
+        "definitions": [
+            {
+                "usr": "c:@F@myMNL_bak1#&1$@N@arma@S@Mat>#d#S0_#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "myMNL_bak1(const arma::mat &, const arma::mat &, const arma::mat &)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/MNP_calc_bak1.cpp",
+                "line": 9,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/Rcpp_dmvnorm.cpp",
+        "file_last_write": 1564609205.0,
+        "definitions": [
+            {
+                "usr": "c:@F@dmvnrm_arma#I#I#I#b#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "dmvnrm_arma(int, int, int, bool)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/Rcpp_dmvnorm.cpp",
+                "line": 8,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/aggMNL.cpp",
+        "file_last_write": 1564771441.0,
+        "definitions": [
+            {
+                "usr": "c:@F@AggMNL#&1$@N@Rcpp@S@Vector>#VI14#@N@Rcpp@ST>1#T@PreserveStorage#&1$@N@Rcpp@S@Matrix>#VI14#@N@Rcpp@ST>1#T@PreserveStorage#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "AggMNL(const Rcpp::NumericVector &, const Rcpp::NumericMatrix &)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/aggMNL.cpp",
+                "line": 6,
+                "column": 15,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/agg_index.cpp",
+        "file_last_write": 1580270948.0,
+        "definitions": [
+            {
+                "usr": "c:@F@AggChoiceIndex#&1I#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "AggChoiceIndex(const int &, const int &)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/agg_index.cpp",
+                "line": 6,
+                "column": 15,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/createNormalizedDummy.cpp",
+        "file_last_write": 1565582450.0,
+        "definitions": [
+            {
+                "usr": "c:@F@createNormalizedDummy#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "createNormalizedDummy(int, int)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/createNormalizedDummy.cpp",
+                "line": 5,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/dmvnrm.cpp",
+        "file_last_write": 1565557951.0,
+        "definitions": [
+            {
+                "usr": "c:@F@dmvnrm#I#I#I#b#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "dmvnrm(int, int, int, bool)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/dmvnrm.cpp",
+                "line": 7,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/dmvnrm_arma2.cpp",
+        "file_last_write": 1506605463.0,
+        "definitions": [
+            {
+                "usr": "c:@F@dmvnrm_arma2#$@N@arma@S@Mat>#d#$@N@arma@S@Row>#d#S0_#b#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "dmvnrm_arma2(arma::mat, arma::rowvec, arma::mat, bool)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/dmvnrm_arma2.cpp",
+                "line": 5,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/dmvnrm_arma3.cpp",
+        "file_last_write": 1543626016.0,
+        "definitions": [
+            {
+                "usr": "c:@F@dmvnrm_arma3#$@N@arma@S@Mat>#d#S0_#S0_#b#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "dmvnrm_arma3(arma::mat, arma::mat, arma::mat, bool)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/dmvnrm_arma3.cpp",
+                "line": 5,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/loopListC.cpp",
+        "file_last_write": 1588919314.0,
+        "definitions": [
+            {
+                "usr": "c:@F@loopListC#I#I#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "loopListC(int, int, int, int)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/loopListC.cpp",
+                "line": 5,
+                "column": 12,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/mlogit.cpp",
+        "file_last_write": 1564715717.0,
+        "definitions": [
+            {
+                "usr": "c:@F@mnl#&1I#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "mnl(const int &, const int &)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/mlogit.cpp",
+                "line": 6,
+                "column": 15,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/movingAvg.cpp",
+        "file_last_write": 1572324891.0,
+        "definitions": [
+            {
+                "usr": "c:@F@movingAvg#d#d#d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "movingAvg(double, double, double)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/movingAvg.cpp",
+                "line": 5,
+                "column": 9,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/mvrnormArma.cpp",
+        "file_last_write": 1564603106.0,
+        "definitions": [
+            {
+                "usr": "c:@F@mvrnormArma#I#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "mvrnormArma(int, int, int)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/mvrnormArma.cpp",
+                "line": 7,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/myDummy.cpp",
+        "file_last_write": 1508172252.0,
+        "definitions": [
+            {
+                "usr": "c:@F@myDummy#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "myDummy(int, int)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/myDummy.cpp",
+                "line": 5,
+                "column": 11,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/MultiProdBLP/MultiProdBLP/src/swapCpp.cpp",
+        "file_last_write": 1576708465.0,
+        "definitions": [
+            {
+                "usr": "c:@F@swapCpp#I#I#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "swapCpp(int, int, int, int)",
+                "file": "D:/MultiProdBLP/MultiProdBLP/src/swapCpp.cpp",
+                "line": 6,
+                "column": 16,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    }
+]

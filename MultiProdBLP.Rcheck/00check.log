@@ -1,0 +1,24 @@
+* using log directory 'D:/MultiProdBLP/MultiProdBLP.Rcheck'
+* using R version 4.2.0 (2022-04-22 ucrt)
+* using platform: x86_64-w64-mingw32 (64-bit)
+* using session charset: UTF-8
+* checking for file 'MultiProdBLP/DESCRIPTION' ... OK
+* checking extension type ... Package
+* this is package 'MultiProdBLP' version '0.1.2'
+* checking package namespace information ... OK
+* checking package dependencies ... NOTE
+Depends: includes the non-default packages:
+  'bayesm', 'Rcpp', 'RcppArmadillo', 'MASS', 'mvtnorm', 'compiler',
+  'parallel'
+Adding so many packages to the search path is excessive and importing
+selectively is preferable.
+* checking if this is a source package ... OK
+* checking if there is a namespace ... OK
+* checking for executable files ... OK
+* checking for hidden files and directories ... OK
+* checking for portable file names ... OK
+* checking whether package 'MultiProdBLP' can be installed ... ERROR
+Installation failed.
+See 'D:/MultiProdBLP/MultiProdBLP.Rcheck/00install.out' for details.
+* DONE
+Status: 1 ERROR, 1 NOTE
